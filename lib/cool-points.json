@@ -1,0 +1,562 @@
+[
+ {
+  "id": "5fe10017-5c97-3fc4-a16a-02997637abdc",
+  "name": "Drinking water point",
+  "type": "water",
+  "lat": 24.94485,
+  "lng": 67.06446
+ },
+ {
+  "id": "f139e1cb-6884-3674-922c-9e1dfd16dbe0",
+  "name": "Drinking water point",
+  "type": "water",
+  "lat": 24.94542,
+  "lng": 67.05442
+ },
+ {
+  "id": "0bb60fe3-095c-353d-ac28-e3dd7a1e2f96",
+  "name": "Drinking water point",
+  "type": "water",
+  "lat": 24.92764,
+  "lng": 67.07628
+ },
+ {
+  "id": "b6e05eb3-d59b-3ff6-bd5f-d61b4c1d3a49",
+  "name": "IWT Enterprises",
+  "type": "water",
+  "lat": 24.9087,
+  "lng": 67.0587
+ },
+ {
+  "id": "9cce5509-de4f-3e96-abe3-4b099ed0cb88",
+  "name": "Drinking water point",
+  "type": "water",
+  "lat": 24.90241,
+  "lng": 67.16952
+ },
+ {
+  "id": "64bd99b0-2c83-3bc4-b013-60074c6eaa9e",
+  "name": "Water Pump",
+  "type": "water",
+  "lat": 24.8749,
+  "lng": 67.1673
+ },
+ {
+  "id": "bcab8b02-2f64-39da-b45d-46c2068bc2e2",
+  "name": "Drinking water point",
+  "type": "water",
+  "lat": 24.84742,
+  "lng": 67.07233
+ },
+ {
+  "id": "f9d63d3e-0425-3bce-9018-7ad64385ae1f",
+  "name": "Water Filter Plant",
+  "type": "water",
+  "lat": 24.84713,
+  "lng": 67.07343
+ },
+ {
+  "id": "9a0986b9-4229-3bdb-9396-c689e9e56394",
+  "name": "Drinking water point",
+  "type": "water",
+  "lat": 24.85969,
+  "lng": 67.02665
+ },
+ {
+  "id": "929459d4-8331-334a-99d4-8874d11624d2",
+  "name": "Drinking water point",
+  "type": "water",
+  "lat": 24.809,
+  "lng": 67.0369
+ },
+ {
+  "id": "9ddb01bc-6400-32a8-97ba-3ed904919c97",
+  "name": "Safari Park",
+  "type": "shade",
+  "lat": 24.92035,
+  "lng": 67.11284
+ },
+ {
+  "id": "58886764-9765-339e-a7fb-feb9493738ed",
+  "name": "Shaheed Benazir Bhutto Park",
+  "type": "shade",
+  "lat": 24.82165,
+  "lng": 67.02154
+ },
+ {
+  "id": "454b5d32-6bdb-3aa2-9a6a-8255f217ec41",
+  "name": "Bagh Ibne Qasim",
+  "type": "shade",
+  "lat": 24.80989,
+  "lng": 67.0246
+ },
+ {
+  "id": "fd59e1f3-725f-3c8f-8232-d83419ef84f8",
+  "name": "Kidney Hill Park",
+  "type": "shade",
+  "lat": 24.88012,
+  "lng": 67.07839
+ },
+ {
+  "id": "996dd28a-4426-31aa-9486-f3dec4309c22",
+  "name": "Hill Park",
+  "type": "shade",
+  "lat": 24.87034,
+  "lng": 67.07063
+ },
+ {
+  "id": "4ef3ff4f-ca32-3d23-abef-3007cae79f95",
+  "name": "Creek Park",
+  "type": "shade",
+  "lat": 24.78189,
+  "lng": 67.09371
+ },
+ {
+  "id": "abdc1b6e-f3ea-30f1-80bc-d97b8efd7793",
+  "name": "Bagh-e-Quaid-e-Azam (Mazar-e-Quaid)",
+  "type": "shade",
+  "lat": 24.8747,
+  "lng": 67.03985
+ },
+ {
+  "id": "4c30b1d3-1685-3c9e-8156-8a10522f6eec",
+  "name": "Pakistan Air Force Museum Park",
+  "type": "shade",
+  "lat": 24.87039,
+  "lng": 67.0961
+ },
+ {
+  "id": "4ee530b2-e987-3fdc-b278-69e862943ad3",
+  "name": "Aziz Bhatti Park",
+  "type": "shade",
+  "lat": 24.91363,
+  "lng": 67.09486
+ },
+ {
+  "id": "4b5bf31f-09a6-36d8-8ef8-b19439e3a8c9",
+  "name": "Badami Bagh",
+  "type": "shade",
+  "lat": 25.06259,
+  "lng": 67.2648
+ },
+ {
+  "id": "5b36a87e-2b27-35f2-9238-785dcbccd87a",
+  "name": "Thornbush Park",
+  "type": "shade",
+  "lat": 24.89992,
+  "lng": 67.00787
+ },
+ {
+  "id": "bfccf41e-8944-3bb9-bcf9-d4b52982e79d",
+  "name": "Bagh-e-Quaid-e-Azam",
+  "type": "shade",
+  "lat": 24.84956,
+  "lng": 67.0232
+ },
+ {
+  "id": "97a46076-23ee-33cf-837e-695a5d821b94",
+  "name": "Karachi University Botanical Garden",
+  "type": "shade",
+  "lat": 24.93295,
+  "lng": 67.12086
+ },
+ {
+  "id": "6e33665f-9fd9-35d6-a934-a6306546179b",
+  "name": "Jheel Park",
+  "type": "shade",
+  "lat": 24.87092,
+  "lng": 67.06326
+ },
+ {
+  "id": "73fc4cd9-5719-3bf0-ad58-326c9fa89b53",
+  "name": "A.K. Khan Park",
+  "type": "shade",
+  "lat": 24.79727,
+  "lng": 67.03651
+ },
+ {
+  "id": "54e2e683-871c-3d9f-92a8-b235fbdc670f",
+  "name": "Quaid-e-Azam Park",
+  "type": "shade",
+  "lat": 24.86152,
+  "lng": 67.33224
+ },
+ {
+  "id": "8eff0040-75cc-35af-ada9-5c8fe339d0f1",
+  "name": "Zamzama Park",
+  "type": "shade",
+  "lat": 24.815,
+  "lng": 67.03872
+ },
+ {
+  "id": "c87bee04-f853-3a85-b10a-71dac695608d",
+  "name": "Nisar Shaheed Park",
+  "type": "shade",
+  "lat": 24.8266,
+  "lng": 67.06205
+ },
+ {
+  "id": "40c5e204-f1ed-3584-a3e0-af06f3b915f6",
+  "name": "Askari Park",
+  "type": "shade",
+  "lat": 24.89464,
+  "lng": 67.06311
+ },
+ {
+  "id": "36e17d3a-29db-30e1-b267-17203ba66b16",
+  "name": "Gulshan e Maymar Park",
+  "type": "shade",
+  "lat": 25.02493,
+  "lng": 67.13574
+ },
+ {
+  "id": "a3e50cb2-288c-33db-84b8-bcc0f3228f03",
+  "name": "Jinnah Park",
+  "type": "shade",
+  "lat": 24.87433,
+  "lng": 67.04387
+ },
+ {
+  "id": "109e3c9b-49c6-3206-b78d-199bba5418b6",
+  "name": "Aunty Park",
+  "type": "shade",
+  "lat": 24.81977,
+  "lng": 67.02761
+ },
+ {
+  "id": "025ba871-badd-3962-ab14-93371aedfe14",
+  "name": "Pakistan Maritime Museum",
+  "type": "shade",
+  "lat": 24.88581,
+  "lng": 67.08987
+ },
+ {
+  "id": "8ef703a4-6ae0-3929-85eb-78f12c91aad1",
+  "name": "Jinnah Park",
+  "type": "shade",
+  "lat": 24.94447,
+  "lng": 67.20533
+ },
+ {
+  "id": "616d1119-25c3-32b6-b72b-746cc079f023",
+  "name": "Burns Garden",
+  "type": "shade",
+  "lat": 24.85231,
+  "lng": 67.01756
+ },
+ {
+  "id": "f2d73c04-7992-3f62-a5ed-5372a9c717c8",
+  "name": "Korangi Model Family Park",
+  "type": "shade",
+  "lat": 24.82742,
+  "lng": 67.16294
+ },
+ {
+  "id": "c89be620-2710-3a52-89d7-a863d41cb7b1",
+  "name": "Family Park",
+  "type": "shade",
+  "lat": 24.92744,
+  "lng": 67.05561
+ },
+ {
+  "id": "fedec577-98a1-3bc3-ad20-c8649d96cee7",
+  "name": "Talem-E-Bagh",
+  "type": "shade",
+  "lat": 24.9287,
+  "lng": 67.07175
+ },
+ {
+  "id": "82060cd2-344b-3892-bf17-a2d7cf30bc1e",
+  "name": "Mehmodabad Park",
+  "type": "shade",
+  "lat": 24.85706,
+  "lng": 67.07589
+ },
+ {
+  "id": "ef5dfe83-2951-33bc-99a3-ad2a29288f29",
+  "name": "Captain Farhan Ali Shaheed Park",
+  "type": "shade",
+  "lat": 24.77666,
+  "lng": 67.0538
+ },
+ {
+  "id": "5b805cb9-af0c-364c-a3b3-822324faaba0",
+  "name": "Block F Park",
+  "type": "shade",
+  "lat": 24.93051,
+  "lng": 67.04433
+ },
+ {
+  "id": "b0ef063f-dfad-3f5c-b730-b15dde4c89ce",
+  "name": "DE Park Steel Town",
+  "type": "shade",
+  "lat": 24.87519,
+  "lng": 67.34411
+ },
+ {
+  "id": "276e8ffb-b71a-3daf-aefa-44e362e0bdf5",
+  "name": "Sir Syed Park",
+  "type": "shade",
+  "lat": 24.93699,
+  "lng": 67.06785
+ },
+ {
+  "id": "49424b8f-c4a8-35e7-a688-b49d1420fba8",
+  "name": "Fateh Family Park",
+  "type": "shade",
+  "lat": 24.92656,
+  "lng": 67.04587
+ },
+ {
+  "id": "ff667194-eb48-3816-9172-bde6f6efe47e",
+  "name": "Hockey Park",
+  "type": "shade",
+  "lat": 24.94209,
+  "lng": 67.05383
+ },
+ {
+  "id": "b0cc2ad8-504f-3e97-9c06-5d56c9928062",
+  "name": "Allama Iqbal Park",
+  "type": "shade",
+  "lat": 24.93167,
+  "lng": 67.07504
+ },
+ {
+  "id": "6d841b0a-c162-3ca7-8b22-f6df00ef6c0e",
+  "name": "Tipu Sultan Shaheed Park",
+  "type": "shade",
+  "lat": 24.96256,
+  "lng": 67.07344
+ },
+ {
+  "id": "dedc8550-b47d-32a9-9d93-ec91906da9c1",
+  "name": "Queens Garden",
+  "type": "shade",
+  "lat": 24.94146,
+  "lng": 67.05471
+ },
+ {
+  "id": "cb1cd365-d065-3ebc-961c-aa579dc72f60",
+  "name": "Nishtar Park",
+  "type": "shade",
+  "lat": 24.87477,
+  "lng": 67.03311
+ },
+ {
+  "id": "5e449c59-e0af-3044-8987-4bfb657316a9",
+  "name": "Scout Park",
+  "type": "shade",
+  "lat": 24.93918,
+  "lng": 67.10471
+ },
+ {
+  "id": "b9639026-441d-3da7-8973-b8c75f517da2",
+  "name": "Chandni Chowk Park",
+  "type": "shade",
+  "lat": 24.8906,
+  "lng": 67.06438
+ },
+ {
+  "id": "f3fe9543-ed2d-33c8-a2a8-53c7e1cf98cc",
+  "name": "Block A Park",
+  "type": "shade",
+  "lat": 24.97364,
+  "lng": 67.03611
+ },
+ {
+  "id": "52edf2f9-178e-3d2d-ab1e-96f5edafd02a",
+  "name": "Morr Park",
+  "type": "shade",
+  "lat": 24.91817,
+  "lng": 67.06804
+ },
+ {
+  "id": "21502dde-1738-3f07-bd5f-948467cdeddb",
+  "name": "Talib Chaman Park",
+  "type": "shade",
+  "lat": 24.95858,
+  "lng": 67.05027
+ },
+ {
+  "id": "cbdffe12-d952-33f0-9365-34b20e36b841",
+  "name": "Karsaz Park",
+  "type": "shade",
+  "lat": 24.88079,
+  "lng": 67.0947
+ },
+ {
+  "id": "b0814c5f-5a4b-3d4b-86a0-04b451c7084e",
+  "name": "Park Sector T 3",
+  "type": "shade",
+  "lat": 25.02372,
+  "lng": 67.14057
+ },
+ {
+  "id": "be0f65da-a61d-3744-84ca-a1a2ff907948",
+  "name": "Hill Park Musharraf colony",
+  "type": "shade",
+  "lat": 24.96063,
+  "lng": 66.92987
+ },
+ {
+  "id": "1c51a19c-b872-3a2e-8015-7413cd101f11",
+  "name": "Moin Akhtar Park",
+  "type": "shade",
+  "lat": 24.81936,
+  "lng": 67.0286
+ },
+ {
+  "id": "e81d4aa7-3952-3d83-a629-0b553ef26799",
+  "name": "Yousuf Molai Park",
+  "type": "shade",
+  "lat": 24.86828,
+  "lng": 67.07448
+ },
+ {
+  "id": "28c9ef77-0e6a-32f8-ace5-b9bdf4644aa2",
+  "name": "Sector U Park",
+  "type": "shade",
+  "lat": 25.01481,
+  "lng": 67.11804
+ },
+ {
+  "id": "05d59813-4fcd-36bd-a389-2670e773a2b8",
+  "name": "Bagh-e-Rustam",
+  "type": "shade",
+  "lat": 24.81551,
+  "lng": 67.0255
+ },
+ {
+  "id": "5ece3dea-2e7c-3da2-8a7f-ce5fa99734ef",
+  "name": "Ayesha Park",
+  "type": "shade",
+  "lat": 24.87193,
+  "lng": 67.0486
+ },
+ {
+  "id": "1cdecab1-4462-33c7-8cc9-21bfefa5b375",
+  "name": "Central Park",
+  "type": "shade",
+  "lat": 25.02255,
+  "lng": 67.12684
+ },
+ {
+  "id": "054ddfc7-8503-34a2-bbd3-bee1eb98649a",
+  "name": "Ameer Khusro Park",
+  "type": "shade",
+  "lat": 24.81329,
+  "lng": 67.03081
+ },
+ {
+  "id": "6d5cf8f5-9113-3153-9add-539e76129a04",
+  "name": "Euphoria Family Park",
+  "type": "shade",
+  "lat": 24.91501,
+  "lng": 67.12348
+ },
+ {
+  "id": "3115711e-3c1a-3aab-b34a-7d22cc7f7149",
+  "name": "Annu Bhai Park",
+  "type": "shade",
+  "lat": 24.91617,
+  "lng": 67.03223
+ },
+ {
+  "id": "325ed338-99d2-3298-8e79-4cbdd95cfb91",
+  "name": "Pone Panch Chowrangi Park",
+  "type": "shade",
+  "lat": 24.9367,
+  "lng": 67.00626
+ },
+ {
+  "id": "86df0c34-f81f-3e4b-9200-75d7591bca72",
+  "name": "Defender Park",
+  "type": "shade",
+  "lat": 24.79025,
+  "lng": 67.12845
+ },
+ {
+  "id": "514162fd-2599-36fb-9e6b-ef6f74db7af3",
+  "name": "ChaaTree Park Sector V",
+  "type": "shade",
+  "lat": 25.01837,
+  "lng": 67.12005
+ },
+ {
+  "id": "1605d272-f19e-3fb1-80a4-fa2eb83c1a51",
+  "name": "Hilal Park",
+  "type": "shade",
+  "lat": 24.80283,
+  "lng": 67.05433
+ },
+ {
+  "id": "3622b986-8e8c-302f-8e5c-76973b8e823a",
+  "name": "Mehmood Ghaznavi Park",
+  "type": "shade",
+  "lat": 24.90403,
+  "lng": 67.08206
+ },
+ {
+  "id": "ff37da5d-9aef-3327-9366-49ee0b784e9a",
+  "name": "Shaheen Park",
+  "type": "shade",
+  "lat": 24.84617,
+  "lng": 67.08087
+ },
+ {
+  "id": "313ab48a-d2ca-34ee-bf80-ecbadebd4521",
+  "name": "Clifton Public Park",
+  "type": "shade",
+  "lat": 24.814,
+  "lng": 67.00808
+ },
+ {
+  "id": "a01e3fd6-d4c6-3d89-9eb4-8fdba6d607d6",
+  "name": "Rizwan Park",
+  "type": "shade",
+  "lat": 24.93265,
+  "lng": 67.07917
+ },
+ {
+  "id": "bebd9e65-142f-3da4-bc4c-3d4637cbb256",
+  "name": "Umer Sharif Park",
+  "type": "shade",
+  "lat": 24.81532,
+  "lng": 67.01368
+ },
+ {
+  "id": "c8b883a4-d5ed-3f31-9819-c7ff84cad670",
+  "name": "Sardar Ali Sabri Park",
+  "type": "shade",
+  "lat": 24.93947,
+  "lng": 67.09763
+ },
+ {
+  "id": "9f033f34-45fb-3df1-a7ec-01e727bc2fb9",
+  "name": "Nasir Hussain Shaheed Park",
+  "type": "shade",
+  "lat": 24.92472,
+  "lng": 67.08706
+ },
+ {
+  "id": "4cedc455-0974-304f-a8fd-2316b9771dc6",
+  "name": "Clifton Garden",
+  "type": "shade",
+  "lat": 24.81959,
+  "lng": 67.03327
+ },
+ {
+  "id": "b30e89df-aeec-3d02-acf2-46d7dfb3ae88",
+  "name": "Nishan-e Haider Park",
+  "type": "shade",
+  "lat": 24.94501,
+  "lng": 67.07797
+ },
+ {
+  "id": "f88dbc82-7a18-3960-b217-20da766f12dd",
+  "name": "Neighbourhood Park",
+  "type": "shade",
+  "lat": 24.80861,
+  "lng": 67.02955
+ }
+]
